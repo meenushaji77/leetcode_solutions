@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "array",
-    "name": "Array"
+    "name": "Array",
+    "tagId": "5"
   },
-  "updatedAt": "2026-11-28T10:54:58.301Z",
-  "problems": []
+  "updatedAt": "2026-11-28T11:07:47.858Z",
+  "problems": [
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0283-move-zeroes.py",
+          "path": "0283-move-zeroes/0283-move-zeroes.py",
+          "sha": "a6666737ea69fc555a533cd5ad33e49ac6b6617f",
+          "lastSyncedAt": "2026-11-28T11:07:47.858Z"
+        }
+      ]
+    }
+  ]
 }
