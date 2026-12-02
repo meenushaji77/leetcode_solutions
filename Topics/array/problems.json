@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T06:14:36.343Z",
+  "updatedAt": "2026-12-02T06:14:42.643Z",
   "problems": [
     {
       "frontendId": "88",
@@ -24,6 +24,26 @@
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.py",
           "sha": "76fd4e0961bdb19dc13fe82eaba99e4f7ed4047c",
           "lastSyncedAt": "2026-12-02T06:14:27.986Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "0136-single-number/",
+      "readmePath": "0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0136-single-number.py",
+          "path": "0136-single-number/0136-single-number.py",
+          "sha": "c5b027735c89d9eda3ab9b30ff6b88a1d211da79",
+          "lastSyncedAt": "2026-12-02T06:14:42.643Z"
         }
       ]
     },
